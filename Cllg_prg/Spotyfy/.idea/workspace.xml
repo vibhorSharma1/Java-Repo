@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="11502cee-4840-4018-b907-de8eb2fefdef" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/HELP.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/java/com/example/demo/Configuration/WebCinfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/java/com/example/demo/Controller/Controller.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/java/com/example/demo/DemoApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/java/com/example/demo/Entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/java/com/example/demo/Repo/UserRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/java/com/example/demo/Service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/test/java/com/example/demo/DemoApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../HTML/BasicSecurity/Backend/demo/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/configuration/JwtRequestFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/configuration/WebSecurity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/controller/EventController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/controller/TokenProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/entity/EventMember.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/entity/EventMemberID.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/entity/Events.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/entity/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/entity/UserEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/exception/UserNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/repository/EventMemberRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/repository/EventRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/repository/UserRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/service/CustomUserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/service/EventCleanUpService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/service/EventService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../EventManager/src/main/java/com/example/EventManager/service/UserServices.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../FlappyBird/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../FlappyBird/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../FlappyBird/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../FlappyBird/FlappyBird.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../FlappyBird/src/Bird.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../FlappyBird/src/GamePannel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/main/java/MusicPlayer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/main/java/org/example/APIClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/main/java/org/example/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/main/java/org/example/MusicPlayer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/main/java/org/example/Song.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/main/java/org/example/UI.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../MusicPlayer/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/Naruto2Dgame.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Object/ObjectDoor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Object/ObjectKey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Object/ObjectScroll.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Object/SuperObject.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Object/objImages/Scrolls.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Object/objImages/door.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Object/objImages/key.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/Tile.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/TileManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/tileImages/grass01.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/tileImages/road04.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/tileImages/tree.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/tileImages/wall.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/tileImages/water00.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/Tiles/tileStructure.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/entity/Entity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/entity/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/entity/childNaruto/down1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/entity/childNaruto/down2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/entity/childNaruto/right1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/entity/childNaruto/right2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/main/AssertSetter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/main/CollisionChecker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/main/GamePannel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Naruto2Dgame/src/main/KeyHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/src/main/java/org/example/APIClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/src/main/java/org/example/YouTubeAPIHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Youtube/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Cllg/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Cllg/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Cllg/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Cllg/src/main/java/org/example/ResourceBun_en_US.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Cllg/src/main/java/org/example/demo/RbDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Cllg/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/First-project-jdbc/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/First-project-jdbc/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/First-project-jdbc/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/First-project-jdbc/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/First-project-jdbc/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/First-project-jdbc/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Rest/src/main/java/com/example/RestDemo/Rest/Services/PersonServices.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Rest/src/main/java/com/example/RestDemo/Rest/Services/impl/PersonService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Rest/src/main/java/com/example/RestDemo/Rest/Services/impl/PersonServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Rest/src/main/java/com/example/RestDemo/Rest/dto/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/src/main/java/org/example/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/src/main/java/org/example/DeselEngine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/src/main/java/org/example/IEngine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/src/main/java/org/example/PetrolEngine.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/SpringCore/src/main/resources/bean.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Student_management/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Student_management/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Student_management/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Student_management/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Student_management/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../JDBC/Student_management/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Programs.iml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2q0xc2VS5zVYI87scEraNsniVij" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;V:/Programs/JAVA/Cllg_prg/Spotyfy/.idea/json-20240303.jar&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="V:\Programs\JAVA\Cllg_prg\Spotyfy\out" />
+      <recent name="V:\Programs\JAVA\Cllg_prg\Spotyfy\.idea\libraries" />
+      <recent name="V:\Programs\JAVA\Cllg_prg\Spotyfy" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="11502cee-4840-4018-b907-de8eb2fefdef" name="Changes" comment="" />
+      <created>1733813370240</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1733813370240</updated>
+    </task>
+    <servers />
+  </component>
+</project>

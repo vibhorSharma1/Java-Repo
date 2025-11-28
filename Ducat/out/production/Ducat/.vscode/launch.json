@@ -1,0 +1,157 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "MultiThreadDemo",
+      "request": "launch",
+      "mainClass": "MultiThreading.MultiThreadDemo",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "InterviewQuestion",
+      "request": "launch",
+      "mainClass": "MultiThreading.InterviewQuestion",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "IODemo",
+      "request": "launch",
+      "mainClass": "IO.IODemo",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "BufferInputExample",
+      "request": "launch",
+      "mainClass": "MultiThreading.BufferInputExample",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "ThreadConstructor",
+      "request": "launch",
+      "mainClass": "MultiThreading.ThreadConstructor",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Test",
+      "request": "launch",
+      "mainClass": "Constructor.Test",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "multiThreadingSecondPrg",
+      "request": "launch",
+      "mainClass": "MultiThreading.multiThreadingSecondPrg",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "MultiThreadingFirstPrg",
+      "request": "launch",
+      "mainClass": "MultiThreading.MultiThreadingFirstPrg",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "InvalidAge",
+      "request": "launch",
+      "mainClass": "InvalidAge",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "UnCheckException",
+      "request": "launch",
+      "mainClass": "UnCheckException",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "FinallyDemo",
+      "request": "launch",
+      "mainClass": "FinallyDemo",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Inheretence",
+      "request": "launch",
+      "mainClass": "Inheretance.Inheretence",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Inheretance",
+      "request": "launch",
+      "mainClass": "Inheretance.Inheretance",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "FirstOopsProgram",
+      "request": "launch",
+      "mainClass": "Oops.FirstOopsProgram",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Demo",
+      "request": "launch",
+      "mainClass": "DataTypes.Demo",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Coversion",
+      "request": "launch",
+      "mainClass": "DataTypes.Coversion",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Test",
+      "request": "launch",
+      "mainClass": "DataTypes.Test",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Test",
+      "request": "launch",
+      "mainClass": "Test",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "type": "java",
+      "name": "Demo",
+      "request": "launch",
+      "mainClass": "Demo",
+      "projectName": "Ducat_f807baed"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "v:/Programs/JAVA/Ducat",
+      "program": "v:/Programs/JAVA/Ducat/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

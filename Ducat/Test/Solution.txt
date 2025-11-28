@@ -1,0 +1,242 @@
+Q 1: What are the Diff Between JVM and JRE ?
+Ans.=> JVM:- JVM  stands for Java Virtual Machine.
+       JVM is resposible for Running the Java Byte Code.
+       JVM converts the .class file (Byte Code) into Machine Code.
+       JVM makes the Java Write Once and Run Anywhere.
+       JVM loads the Class and Checks the Byte Code for Safety Purpose.
+       JVM compile the ByteCode by JIT compiler (Just in Time comipler) that converts the Bytecode into native machine code.
+       JVM has a Garbage collector which manages the Memory Automatically.
+       JVM does not contain any librease and Development Tools.
+
+       Ex- JVM is just like the Engine of a Car.
+
+
+       JRE:- JRE stands for Java RunTime Environment.
+             JRE provides the Environment to JVM for Running the Java ByteCode.
+             JRE is equal to the combination of JVM and the java librease.
+             JRE is plateform dependent.
+             JRE have the Core librease like java.utils , java.io etc.
+             JRE have Supporting Files like Configuration files.
+             JRE does not have Compiler that is javac.
+
+             Ex- JRE is a car.
+
+Q 2. What are the Diff Between PlateForm Dependent and PlateForm/Machine Independent ?
+Ans. => PlateForm Dependent:- "PlateForm Dependents means that the code is written in a System was bounded to that PlateForm.
+                               means it was only Run or underStand by only and only that configuration System not by Every."
+                            -> PlateForm Dependent Languages Like C compiles the Source Code and converts them into the Machine
+                               Code that was only underStand by that Machine because at the compile time it take its memory or space according
+                               to the System COnfiguration 
+                            -> Example In the C Language , when the configuration is 32 bytes then the size of int is 2byte.
+                               but in the 64 bytes System it will takes the 4 bytes that show that the memory allocation of 
+                               in PlateForm Dependent Language dependents on the Configuration of the System .
+                Code:-
+                In the 32 byte Sytem 
+
+                  #include<stdio.h>
+                  #inclue<conio.h>
+
+                  void main(){
+                    int a=1;
+                    printf("%d",sizeOf(a));  //2
+                  }               
+        
+                In the 64 byte System 
+                  
+                   #include<stdio.h>
+                  #inclue<conio.h>
+
+                  void main(){
+                    int a=1;
+                    printf("%d",sizeOf(a)); // 4
+                  }    
+
+        Machine/PlateForm Independent: "PlateForm Independent or Machine Independent means that when the Code is written in a System
+                                        that was not only bounded to that System which was also run or execute in the Other System"
+                                      ->PlateForm Independent Language like Java , Firstly Compiles the Code and Generate the ByteCode 
+                                        that was not Machine or PlateForm dependent because every Machine knows the Byte Language.
+                                        After the Creating the ByteCode File(.class file) we will share it to other they will run if they have JVM or JRE in there System .
+                                        Example As in the C Language the size of Int is Depent on the System Configuration but in case of Java
+                                        it was Independent java primitive datatype occupy the same space in every PlateForm. 
+
+
+Q3. What is TypeCasting , useOf TypeCasting and Types of TypeCasting ?
+Ans. => TypeCasting:- TypeCasting means to converts the One DataType Variable to another DataType Variable.
+                       or we can sday the convcersion from One DataType to another DataType.
+
+        Use Of TypeCasting:- * To control the precision eg. integer division vs floting-point.
+                             * To memory by save the Data into smaller data type .
+
+        Type of TypeCastiong:- TypeCasting  was of 2 type :
+                                -> Implicite TypeCasting  -> Explicite TypeCasting
+
+               Implicite TypeCasting:- In this the convcersion from smaller datatype to Larger DataType was performed.
+                                       It was perform by the Compiler.
+
+                                       Example:- class Test{
+                                            public static void main(String []args){
+                                                byte originalVar=10;
+                                                int afterConversion=originalVar;
+                                            }
+                                       }     
+               Explicite TypeCasting:- In this the convcersion from the larger DataType to the Smaller DataType is performed.
+                                      It was perform by the Programer 
+
+                                      Example:- class Test{
+                                            public static void main(String []args){
+                                                int originalVar=10;
+                                                byte afterConversion=(byte)originalVar;
+                                            }
+                                       }               
+                                       Warning: Without the Expicite convcersion(by (<DataType>))  the error is Generated
+                                                Says Loss of  Data.   
+
+Q4. Describe the Characterstics  of OOP's with example?
+Ans. =>OOP's  was the basic concept of the Object Oriented Languages.
+       OOP's have 4 components nameds as:
+       1.Inheretance                 2.Encapsulation
+       3.Polymorphism                4.Abstraction
+
+      Inheretance: It was define as the concept of reusing the properties of Super class by Sub class 
+                    By inherete its with the help of "extend" keyword.
+                    Inheretance in the java only has 2 types.
+                       *Single Inheretance     *Multi-Level Inheretance
+
+                    Single Inheretance:- In this only 2 class was involved name super class and sub class.
+                                         Sub-class inheretes the properties of Super class.
+
+                                         Example-
+                                          class SuperClass{
+                                            int a=10;
+                                            void showA(){
+                                                System.out.println(a);
+                                            }
+                                          }
+                                          class SubClass extends SuperClass{
+                                            int b=5;
+                                            void showSum(){
+                                                System.out.println(a+b);
+                                            }
+                                          }
+                                          public class Test{
+                                            pubic static void main(String []args){
+                                                SubClass sub=new SubClass();
+                                                sub.showSum();
+                                                sub.showA();
+                                            }
+                                          }    
+                        Multi-level Inheretance:- In this more than 2 class involve in the Inheretance process.
+
+                                        Example-
+                                            class SuperSuperClass{
+                                                void show(){
+                                                    System.out.println("SuperSuperClass method");
+                                                }
+                                            }
+                                            class SuperClass extend SuperSuperClass{
+                                                void showInSuperClass(){
+                                                     System.out.println("SuperClass method");
+                                                }
+                                            }
+                                            class SubClas{
+                                                void showInSub(){
+                                                     System.out.println("SubClass method");
+                                                }
+                                            }
+                                            public class Test{
+                                                pubic static void main(String []args){
+                                                    SubClas sub=new SubClas();
+                                                    sub.showInSub();
+                                                    sub.showInSuperClass();
+                                                    sub.show();
+                                                }
+                                            }
+       Encapsulation: Encapsulation means to wrap up the properties and the behavior in a single entity.
+                        It was also used in Abstraction.
+
+                        Example: 
+                            class Test{
+                                int property1=10;
+                                int property2=20;
+
+                                void behavior1(){
+                                    System.out.println("hello");
+                                }
+                                void behavior2(){
+                                    System.out.println("hi");
+                                }
+                            } 
+           Polymorphism: Polymorphism is define as the same name method or function have different behavior on different use case.
+                         It has 2 type :
+                            1.OverRidding     2.OverLoading
+
+                            OverLoading: It is a concept used in a same class.
+                                         In this we give the 2 or more definatioin to a same function having diffrent Signature.
+
+                                         Example- class Test{
+                                            void add(int a,int b){
+                                                System.out.println(a+b);
+                                            }
+                                            void add(int a,int b,int c){
+                                                System.out.println(a+b+c);
+                                            }
+                                         }  
+                            OverRidding:It is used in Inheretance.
+                                        In this we give the 2 or more defination to a same function having same Signature.
+
+                                        Example- class Test{
+                                            void sound(){
+                                                System.out.print("hello");
+                                            }
+                                        }   
+                                        class Hello extend Test{
+                                            void sound(){
+                                                System.out.print("hi");
+                                            }
+                                        } 
+           Abstraction:- Abstraction means to hide the Sensitive data from the user and just showing the functions.
+                        like ATM.
+
+                        Example-
+                        class Test{
+                            private int a=10;
+                            pubic void show(){
+                                System.out.print(a);
+                            }
+                        }   
+
+
+Q5. diffrenece Between Class and Object ?
+Ans.=>Class : "Class is the Blue print of an object".
+               Class is the Collection of Properties and the behavior .
+
+               Example. 
+                class Test{
+                    int a;
+                    int b;
+                    void showA(){
+                        System.out.println(a);
+                    }
+                    void showB(){
+                        System.out.println(b);
+                    }
+                }   
+      Object: "Object is the Implemention of the Class"
+                Object is created by the new keyword.
+
+             Example:
+             class Test{
+                    int a;
+                    int b;
+                    void showA(){
+                        System.out.println(a);
+                    }
+                    void showB(){
+                        System.out.println(b);
+                    }
+                }
+                clas Demo{
+                    public static void main(String []agrs){
+                        Test t=new Test();
+                    }
+                }                                                                                  

@@ -1,0 +1,94 @@
+
+---------------------------------------------------------------------------
+                            Date--20/9/2024
+----------------------------------------------------------------------------
+//only 7 method to take input from user in Java Lang
+1.Buffer reader -- BufferedReader br=new BufferedReader(InputStreamReader(System.in))
+2.Scanner class -- Scanner sc=new Scanner(System.in)
+3.Console class -- System.console().readline("")
+4.DataInput class --DataInputStream dis=new DataInputStream(System.in)
+5.Command line argument 
+6.JOptionPane(Graphical User Interface) --{
+        String name=JOptionPane.showInputDialog("Enter your name");
+        JOptionPane.showMessageDialog(null,name);
+}
+7.System.in.read() Method -- int ch= System.in.read(); //read only one charater
+
+//jo code jvm cache m store krta hai us ko hotspot code bolte hai
+
+//Swapping two number without using third varible
+        // a=a+b;
+        // b=a-b;
+        // a=a-b;
+        // System.out.println(a+"  "+b);
+        
+        // a=a*b;
+        // b=a/b;
+        // a=a/b;
+        // System.out.println(a+"  "+b);
+        
+        
+        // a=a^b;
+        // b=a^b;
+        // a=a^b;
+        // System.out.println(a+"  "+b);
+
+=> What is IEEE ?=> Institute of Electrical and Electronic Engineers
+=> What is the diff between float and double ? For float-1(Sign),8(Exponent),23(Mantissa )
+                                               For double-1(Sign),11(Exponent),52(Mantissa )       
+
+size of boolean in windows is 2 bits, so it can store only 2 values true or false.
+
+Why the type casting of byte datatype goes into negative value ?
+
+String Pool--1. Every string value store in it .
+             2. If we Dublicacy the  String of same value then both will have reference on same object .
+
+---------------------------------------------------------------------------
+                            Date--24/9/2024
+----------------------------------------------------------------------------
+
+
+=> * is used for read the file in cmd and also can be use to print any thing from console or terminal .
+=> == is used to compare the reference of two objects in string pool.
+=> .equal method compare the value of two object .
+=> When we use new keyword then it store the string in heap or pool.But withod calling intern() method we get the heap reference and 
+   when we call intern() method then it will return the same reference as that is already present in String Pool.
+=> when we change the string then the value change in both heap or pool.   
+
+
+Define System.out.print() ?
+=> print is a method of non-static type and out is a object of PrintStream class which is static and it is define in System class .
+=> SRP(Single Responsibility Principle)
+=> Default location of printing the value is console or terminal .
+
+---------------------------------------------------------------------------
+                            Date--27/9/2024
+----------------------------------------------------------------------------
+Even odd logic by XOR operation:
+=>if((n^1)==(n-1)){
+            System.out.println("odd");
+        }else{
+            System.out.println("even");
+        }
+Even odd logic by AND operation:
+=>if((n&1)==1){
+            System.out.println("odd");
+        }else{
+            System.out.println("even");
+        }  
+=>.equals() method is used to compare the value of two object .
+=>.compareTo() method is calculating two string values by char by char and return the difference between two charater.
+   Example - A-65,Y=97 then A.compareTO("Y")=-32.
+   It is called Lexicographical order of strings .
+   UseCase on searching the contact on own phone's  contacts list.
+   It decrease the comparastion  time . 
+=>System.nanoTime()-- gives the current time in nano second . 
+=>StringBuilder--Not thread safe.,Faster.
+=>StringBuffer-- thread safe.
+=>StringBuilder initial capacity is 16 character and when we cross the capacity then the new capacity is (prevous*2 +2) 34 (increase only one time ) then increase according to the lenght of input.   
+=>Why plus 2 ?   
+1-- for data and 1 for encoding.       
+
+
+
